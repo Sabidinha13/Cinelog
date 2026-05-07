@@ -1,0 +1,19 @@
+# Android
+*.iml
+.gradle
+/local.properties
+/.idea
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Kotlin
+*.class
+
+# Pasta de build do app
+app/build/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
