@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.cinelog.app.ui.fragments.HomeFragment"
+        android:label="Catálogo" />
+
+    <fragment
+        android:id="@+id/watchlistFragment"
+        android:name="com.cinelog.app.ui.fragments.WatchlistFragment"
+        android:label="Watchlist" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.cinelog.app.ui.fragments.ProfileFragment"
+        android:label="Perfil" />
+
+</navigation>

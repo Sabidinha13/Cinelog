@@ -1,0 +1,142 @@
+[
+    {
+        "merged": "com.cinelog.app-merged_res-54:/navigation_nav_graph.xml.flat",
+        "source": "com.cinelog.app-main-56:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/drawable_bg_avatar.xml.flat",
+        "source": "com.cinelog.app-main-56:/drawable/bg_avatar.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.cinelog.app-main-56:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/layout_fragment_profile.xml.flat",
+        "source": "com.cinelog.app-main-56:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/drawable_ic_watchlist.xml.flat",
+        "source": "com.cinelog.app-main-56:/drawable/ic_watchlist.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/drawable_ic_favorite_filled.xml.flat",
+        "source": "com.cinelog.app-main-56:/drawable/ic_favorite_filled.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/drawable_ic_favorite_outline.xml.flat",
+        "source": "com.cinelog.app-main-56:/drawable/ic_favorite_outline.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/layout_activity_movie_detail.xml.flat",
+        "source": "com.cinelog.app-main-56:/layout/activity_movie_detail.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/layout_activity_add_movie.xml.flat",
+        "source": "com.cinelog.app-main-56:/layout/activity_add_movie.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/color_nav_item_color.xml.flat",
+        "source": "com.cinelog.app-main-56:/color/nav_item_color.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/drawable_ic_profile.xml.flat",
+        "source": "com.cinelog.app-main-56:/drawable/ic_profile.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.cinelog.app-main-56:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/layout_activity_main.xml.flat",
+        "source": "com.cinelog.app-main-56:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.cinelog.app-main-56:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.cinelog.app-main-56:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.cinelog.app-main-56:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.cinelog.app-main-56:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/drawable_ic_movie_placeholder.xml.flat",
+        "source": "com.cinelog.app-main-56:/drawable/ic_movie_placeholder.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.cinelog.app-main-56:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/drawable_bg_circle_dark.xml.flat",
+        "source": "com.cinelog.app-main-56:/drawable/bg_circle_dark.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/drawable_ic_home.xml.flat",
+        "source": "com.cinelog.app-main-56:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.cinelog.app-main-56:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.cinelog.app-main-56:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/layout_item_movie_grid.xml.flat",
+        "source": "com.cinelog.app-main-56:/layout/item_movie_grid.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/drawable_ic_search.xml.flat",
+        "source": "com.cinelog.app-main-56:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.cinelog.app-main-56:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/layout_fragment_home.xml.flat",
+        "source": "com.cinelog.app-main-56:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/drawable_ic_add.xml.flat",
+        "source": "com.cinelog.app-main-56:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.cinelog.app-main-56:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/drawable_bg_search.xml.flat",
+        "source": "com.cinelog.app-main-56:/drawable/bg_search.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/layout_fragment_watchlist.xml.flat",
+        "source": "com.cinelog.app-main-56:/layout/fragment_watchlist.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.cinelog.app-main-56:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.cinelog.app-main-56:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.cinelog.app-main-56:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.cinelog.app-merged_res-54:/layout_item_movie_list.xml.flat",
+        "source": "com.cinelog.app-main-56:/layout/item_movie_list.xml"
+    }
+]

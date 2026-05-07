@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_orange">#FF6B35</color>
+    <color name="accent_orange_alpha">#33FF6B35</color>
+    <color name="bg_dark">#0F0F0F</color>
+    <color name="bg_elevated">#2C2C2E</color>
+    <color name="bg_surface">#1C1C1E</color>
+    <color name="black">#FF000000</color>
+    <color name="divider_color">#2C2C2E</color>
+    <color name="green_watched">#30D158</color>
+    <color name="nav_item_selected">#FF6B35</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="star_color">#FFD60A</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8E8E93</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">CineLog</string>
+    <string name="nav_catalog">Catálogo</string>
+    <string name="nav_profile">Perfil</string>
+    <string name="nav_watchlist">Watchlist</string>
+    <style name="Theme.CineLog" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent_orange</item>
+        <item name="colorPrimaryVariant">@color/bg_surface</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent_orange</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/bg_dark</item>
+        <item name="colorSurface">@color/bg_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="android:navigationBarColor">@color/bg_surface</item>
+        <item name="colorControlActivated">@color/accent_orange</item>
+        <item name="colorControlHighlight">@color/accent_orange_alpha</item>
+        
+        <item name="colorOutline">@color/bg_elevated</item>
+    </style>
+</resources>
